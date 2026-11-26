@@ -1,0 +1,11 @@
+
+  GET|HEAD       / ........................................................................ home › PageController@home
+  GET|HEAD       about .................................................................. about › PageController@about
+  GET|HEAD       catalog/{id} .................................................. catalog.show › PageController@catalog
+  GET|HEAD       courses/{slug} ................................................. courses.show › PageController@course
+  GET|HEAD       hello/{name?} .......................................................... hello › PageController@hello
+  GET|HEAD       posts/{post}/comments/{comment} .............................. comments.show › PageController@comment
+  GET|HEAD       user/{id} .......................................................... users.show › PageController@show
+
+                                                                                                    Showing [7] routes
+
